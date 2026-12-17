@@ -1,0 +1,24 @@
+name: Report a bug
+description: Tell us what went wrong while playing Wake.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Reports are public. Leave out room codes, invite links, and personal information.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Tell us what you expected and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: If you remember, include the game settings and what you did just before it happened.
+  - type: input
+    id: platform
+    attributes:
+      label: Which device and browser did you use?
+      placeholder: "For example, Safari on iPhone"
